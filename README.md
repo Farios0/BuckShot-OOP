@@ -5,7 +5,7 @@ Progetto per programmazione ad oggetti: replica di Buckshot roulette tramite Jav
 > **Stato del progetto:** In sviluppo — la logica core e il flusso di partita sono completi e giocabili; sono in corso l'estensione dell'AI, l'interfaccia del menu e l'integrazione audio.
 
 ## Anteprima
-![Screenshot del gameplay](docs/screenshot.png)
+![Screenshot del gameplay](docs/Screenshot.png)
 
 ## Funzionalità e Roadmap
 - [x] Architettura core progettata tramite UML e logica di gioco completa
