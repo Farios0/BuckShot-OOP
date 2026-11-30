@@ -16,7 +16,7 @@ Progetto per programmazione ad oggetti: replica di Buckshot roulette tramite Jav
 - [ ] Estensione della copertura dei test
 
 ## Architettura e Strategia AI
-* **Architettura:** Il progetto segue il pattern [MVC] per separare logica di dominio, interfaccia grafica e controllo. I diagrammi UML sono disponibili in [`docs/uml/`](docs/uml/).
+* **Architettura:** Il progetto segue il pattern [MVC] per separare logica di dominio, interfaccia grafica e controllo. I diagrammi UML sono disponibili in [`docs/UML/`](docs/UML/).
 
 ## Tecnologie utilizzate
 * **Linguaggio:** Java [25]
