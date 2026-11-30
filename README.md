@@ -19,13 +19,13 @@ Progetto per programmazione ad oggetti: replica di Buckshot roulette tramite Jav
 * **Architettura:** Il progetto segue il pattern [MVC] per separare logica di dominio, interfaccia grafica e controllo. I diagrammi UML sono disponibili in [`docs/uml/`](docs/uml/).
 
 ## Tecnologie utilizzate
-* **Linguaggio:** Java [21]
+* **Linguaggio:** Java [25]
 * **UI:** JavaFX
 * **Build & Dipendenze:** Gradle
 * **Testing & Qualità:** JUnit 5, [Checkstyle / PMD / SpotBugs]
 
 ## Requisiti e Avvio
-Assicurati di avere installato **JDK [21 o superiore]**.
+Assicurati di avere installato **JDK [25 o superiore]**.
 
 ```bash
 # Clona il repository
